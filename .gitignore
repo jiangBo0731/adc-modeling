@@ -1,0 +1,26 @@
+# Local OS, editor and Office files
+.DS_Store
+._*
+~$*
+*.asv
+*.m~
+*~
+.vscode/
+.idea/
+
+# Private working notes and disposable files
+local/
+.env
+.env.*
+*.pem
+*.key
+
+# Raw simulation outputs are grouped per run. Keep the run guide.
+**/runs/*
+!**/runs/README.md
+
+# MATLAB build products and caches
+slprj/
+codegen/
+*.slxc
+*.mex*

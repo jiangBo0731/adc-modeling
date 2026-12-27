@@ -1,0 +1,6 @@
+*.m text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.pptx binary
+*.mat binary
+*.fig binary
