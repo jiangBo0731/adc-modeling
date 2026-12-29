@@ -4,7 +4,9 @@
 
 已验证六位 [Split-Capacitor 单端模型](6位adc-split-hb建模/README.md) 和 [Conventional 全差分模型](6位adc-hb建模/README.md)。三位单端 Conventional 通过 [sar3-v0.1.0](https://github.com/jiangBo0731/adc-modeling/tree/sar3-v0.1.0) 查阅。个人建模 PPT 的只读约定见 [AGENTS.md](AGENTS.md)。
 
-下一项是 **Energy Saving**。先按图 5-5 核对采样初态、首次比较前的下极板接地动作和次高位电容拆分，再用图 5-6 核对六位全差分波形。
+已验证 [六位单端 Energy Saving](https://github.com/jiangBo0731/adc-modeling/tree/sar6-energy-saving-single-ended)。在 Vref 为 1.2 V、单位电容为 1 fF 时，[0.4 V 单次转换](6位adc-energy-saving-hb建模/docs/figures/CDAC_single_0p4V.png) 输出 `010101`，首拍参考源净供能为 0，六步共 28.6425 fJ。64 个码中心等权均值为 26.1675 fJ/次，1024 个正弦样本均值为 24.310546875 fJ/次。
+
+下一步在 [Energy Saving 原工程](6位adc-energy-saving-hb建模/matlab/) 内将单端模型改为全差分，保留文件名。按图 5-5 核对两侧开关动作，再用图 5-6 核对六位全差分波形。单端版由标签 `sar6-energy-saving-single-ended` 保存。
 
 ## 六种开关算法
 
