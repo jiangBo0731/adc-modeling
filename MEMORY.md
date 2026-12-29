@@ -6,7 +6,9 @@
 
 已验证 [六位单端 Energy Saving](https://github.com/jiangBo0731/adc-modeling/tree/sar6-energy-saving-single-ended)。在 Vref 为 1.2 V、单位电容为 1 fF 时，[0.4 V 单次转换](6位adc-energy-saving-hb建模/docs/figures/CDAC_single_0p4V.png) 输出 `010101`，首拍参考源净供能为 0，六步共 28.6425 fJ。64 个码中心等权均值为 26.1675 fJ/次，1024 个正弦样本均值为 24.310546875 fJ/次。
 
-下一步在 [Energy Saving 原工程](6位adc-energy-saving-hb建模/matlab/) 内将单端模型改为全差分，保留文件名。按图 5-5 核对两侧开关动作，再用图 5-6 核对六位全差分波形。单端版由标签 `sar6-energy-saving-single-ended` 保存。
+已验证[六位全差分 Monotonic](6位adc-monotonic-hb建模/docs/model.md)。图 5-8 的输入得到 `111100`。在 1.2 V 参考电压、1 fF 单位电容下，64 个码中心等权均值为 22.32 fJ/次，1024 个正弦样本均值为 20.463046875 fJ/次。见[逐拍共模与能耗核对](设计经验库/06_仿真与验证方法/经验-9031c7a8ccfe.md)。
+
+Energy Saving 的差分改造暂时搁置。接下来按图 5-9 和图 5-10 讨论 MCS，先核对采样时下极板接 VCM 和首次比较后的双侧切换。
 
 ## 六种开关算法
 
