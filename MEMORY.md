@@ -10,6 +10,8 @@
 
 已验证[六位全差分 MCS](6位adc-mcs-hb建模/docs/model.md)。图 5-10 的输入得到 `111100`，单位电容为 1 fF 时六步净供能为 6.265625 fJ。在 1.2 V 参考电压下，64 个码中心等权均值为 14.6475 fJ/次，1024 个正弦样本均值为 12.790546875 fJ/次。Energy Saving 的差分改造暂时搁置。
 
+已验证[六位全差分 IMCS](6位adc-imcs-hb建模/docs/model.md)。图 5-12 的输入得到 `111100`，单位电容为 1 fF 时净供能为 6.265625 fJ。下极板采样使首拍差分极性反转，比较器接 N 正、P 负。判为 1 后下一对电容 P 升、N 降。默认理想条件下，1024 个正弦采样点与 64 个码中心均通过，逐拍净供能与 MCS 在数值精度内一致。
+
 ## 六种开关算法
 
 依据 Albert Hsu Ting Chang 的 MIT 博士论文 *Low-Power High-Performance SAR ADC with Redundancy and Digital Background Calibration*，第 5.1.1 节，第 125–141 页。下表列出各方案的原理图与六位上极板波形。

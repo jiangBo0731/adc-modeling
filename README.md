@@ -1,6 +1,6 @@
 # ADC 建模任务
 
-用 MATLAB 搭建 SAR ADC 行为模型，记录每次比较前的开关状态、CDAC 极板电压和参考源净供能。已验证六位全差分 Conventional、Monotonic 和 MCS，以及六位单端 Split-Capacitor 和 Energy Saving。比较能耗前需统一单端或差分配置、输入分布和计能范围。
+用 MATLAB 搭建 SAR ADC 行为模型，记录每次比较前的开关状态、CDAC 极板电压和参考源净供能。已验证六位全差分 Conventional、Monotonic、MCS 和 IMCS，以及六位单端 Split-Capacitor 和 Energy Saving。比较能耗前需统一单端或差分配置、输入分布和计能范围。
 
 ## 从这里开始
 
@@ -8,6 +8,7 @@
 | --- | --- |
 | 建模范围和测试任务 | [ADC 建模任务](<ADC 建模任务.pdf>) |
 | 当前进度、六位建模顺序和论文图号 | [项目总记录](MEMORY.md) |
+| 六位全差分 IMCS | [仿真入口](6位adc-imcs-hb建模/matlab/testbench/simImcsSarADC.m) · [下极板采样与逐步供能](6位adc-imcs-hb建模/docs/model.md) · [图 5-12 输入的波形](6位adc-imcs-hb建模/docs/figures/CDAC_Fig5-12.png) |
 | 六位全差分 MCS | [仿真入口](6位adc-mcs-hb建模/matlab/testbench/simMcsSarADC.m) · [三电平开关与逐步供能](6位adc-mcs-hb建模/docs/model.md) · [图 5-10 输入的波形](6位adc-mcs-hb建模/docs/figures/CDAC_Fig5-10.png) |
 | 六位全差分 Monotonic | [仿真入口](6位adc-monotonic-hb建模/matlab/testbench/simMonotonicSarADC.m) · [逐拍数据与验证](6位adc-monotonic-hb建模/docs/model.md) · [图 5-8 输入的波形](6位adc-monotonic-hb建模/docs/figures/CDAC_Fig5-8.png) |
 | 六位 Energy Saving | [仿真入口](6位adc-energy-saving-hb建模/matlab/testbench/simEnergySavingSarADC.m) · [自动验证](6位adc-energy-saving-hb建模/matlab/tests/testCdacHistory.m) · [单端 0.4 V 波形](6位adc-energy-saving-hb建模/docs/figures/CDAC_single_0p4V.png) |
@@ -17,7 +18,7 @@
 | 如何核对一次转换 | [验证方法与手算例子](6位adc-hb建模/docs/verification.md) |
 | 参数和建模过程的演示记录 | [3-Bit Conventional SAR ADC 建模记录](<3-Bit Conventional SAR ADC 建模记录.pptx>) |
 
-在对应工程的 `matlab/testbench/` 中运行 [simMcsSarADC.m](6位adc-mcs-hb建模/matlab/testbench/simMcsSarADC.m)、[simMonotonicSarADC.m](6位adc-monotonic-hb建模/matlab/testbench/simMonotonicSarADC.m)、[simEnergySavingSarADC.m](6位adc-energy-saving-hb建模/matlab/testbench/simEnergySavingSarADC.m)、[simSplitCapacitorSarADC.m](6位adc-split-hb建模/matlab/testbench/simSplitCapacitorSarADC.m) 或 [simConventionalSarADC.m](6位adc-hb建模/matlab/testbench/simConventionalSarADC.m)。运行顶层后，在 MATLAB 命令窗口输入 `testCdacHistory` 可检查当前工程的逐拍结果。
+在对应工程的 `matlab/testbench/` 中运行 [simImcsSarADC.m](6位adc-imcs-hb建模/matlab/testbench/simImcsSarADC.m)、[simMcsSarADC.m](6位adc-mcs-hb建模/matlab/testbench/simMcsSarADC.m)、[simMonotonicSarADC.m](6位adc-monotonic-hb建模/matlab/testbench/simMonotonicSarADC.m)、[simEnergySavingSarADC.m](6位adc-energy-saving-hb建模/matlab/testbench/simEnergySavingSarADC.m)、[simSplitCapacitorSarADC.m](6位adc-split-hb建模/matlab/testbench/simSplitCapacitorSarADC.m) 或 [simConventionalSarADC.m](6位adc-hb建模/matlab/testbench/simConventionalSarADC.m)。运行顶层后，在 MATLAB 命令窗口输入 `testCdacHistory` 可检查当前工程的逐拍结果。
 
 ## 项目和版本
 
